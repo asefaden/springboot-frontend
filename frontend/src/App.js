@@ -1,8 +1,8 @@
 import React, { useState, useEffect } from 'react';
 import { BrowserRouter as Router, Routes, Route, Link, Navigate } from 'react-router-dom';
 
-const API_URL = process.env.REACT_APP_API_URL || "http://localhost:8081/api/services";
-const AUTH_URL = process.env.REACT_APP_AUTH_URL || "http://localhost:8081/api/auth/login";
+const API_URL = process.env.REACT_APP_API_URL || "http://localhost:8080/api/services";
+const AUTH_URL = process.env.REACT_APP_AUTH_URL || "http://localhost:8080/api/auth/login";
 //const API_URL = "https://spring.app.aletcloud.com/api/services";
 //const AUTH_URL = "https://spring.app.aletcloud.com/api/auth/login";
 
